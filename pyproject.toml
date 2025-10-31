@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "new-django-project"
+version = "0.1.0"
+description = "A CLI to bootstrap Django projects"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+authors = [
+  { name = "Pedro Luis Dias", email = "diasluip@exemplo.com" }
+]
+
+maintainers = [
+  { name = "Pedro Luis Dias", email = "diasluip@exemplo.com" }
+]
+
+keywords = ["django", "starter", "cli", "boilerplate", "automation", "create-django-app"]
+
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Framework :: Django",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Software Development :: Code Generators",
+  "Topic :: Software Development :: Build Tools",
+]
+
+dependencies = [
+  
+]
+
+[project.optional-dependencies]
+dev = ["twine"]
+
+[project.urls]
+Homepage = "https://github.com/diaslui/new-django-project"
+Repository = "https://github.com/diaslui/new-django-project"
+Issues = "https://github.com/diaslui/new-django-project/issues"
